@@ -1,5 +1,7 @@
 # Namespace: replay
 
+A namespace serving as the entry point for functionality having to do with the replay capability.
+
 ## Table of contents
 
 ### Variables

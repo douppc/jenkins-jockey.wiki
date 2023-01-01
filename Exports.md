@@ -55,7 +55,7 @@ There are several [commands](../wiki/commands) that can be called as well as som
 - [Servers](../wiki/Servers)
 - [UnknownItem](../wiki/UnknownItem)
 
-### Other Classes
+### Replay Classes
 
 - [ReplayFile](../wiki/ReplayFile)
 
