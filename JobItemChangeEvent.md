@@ -46,6 +46,8 @@ The item that was changed.
 ▸ **propertyChanged**(`prop`): `boolean`
 
 Indicates whether a given property has changed.
+This is more convenient than checking the [changedProperties](../wiki/JobItemChangeEvent#changedproperties) property since
+the property may be `undefined`, which indicates that all properties changed.
 
 #### Parameters
 
