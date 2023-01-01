@@ -22,6 +22,7 @@ There are several [commands](../wiki/commands) that can be called as well as som
 ### Namespaces
 
 - [commands](../wiki/commands)
+- [config](../wiki/config)
 - [model](../wiki/model)
 - [replay](../wiki/replay)
 
@@ -56,7 +57,6 @@ There are several [commands](../wiki/commands) that can be called as well as som
 
 ### Other Classes
 
-- [Config](../wiki/Config)
 - [ReplayFile](../wiki/ReplayFile)
 
 ### Events

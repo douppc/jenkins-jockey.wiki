@@ -1,39 +1,29 @@
-# Class: Config
+# Namespace: config
 
 Provides access to Jenkins Jockey configuration.
 
 ## Table of contents
 
-### Constructors
+### Functions
 
-- [constructor](../wiki/Config#constructor)
+- [addExtraJobClass](../wiki/config#addextrajobclass)
+- [addExtraJobContainerClass](../wiki/config#addextrajobcontainerclass)
+- [addServer](../wiki/config#addserver)
+- [getExtraJobClasses](../wiki/config#getextrajobclasses)
+- [getExtraJobContainerClasses](../wiki/config#getextrajobcontainerclasses)
+- [getServers](../wiki/config#getservers)
+- [hideDisabled](../wiki/config#hidedisabled)
+- [removeExtraJobClass](../wiki/config#removeextrajobclass)
+- [removeExtraJobContainerClass](../wiki/config#removeextrajobcontainerclass)
+- [removeServer](../wiki/config#removeserver)
+- [renameServer](../wiki/config#renameserver)
+- [setHideDisabled](../wiki/config#sethidedisabled)
 
-### Methods
-
-- [addExtraJobClass](../wiki/Config#addextrajobclass)
-- [addExtraJobContainerClass](../wiki/Config#addextrajobcontainerclass)
-- [addServer](../wiki/Config#addserver)
-- [getExtraJobClasses](../wiki/Config#getextrajobclasses)
-- [getExtraJobContainerClasses](../wiki/Config#getextrajobcontainerclasses)
-- [getServers](../wiki/Config#getservers)
-- [hideDisabled](../wiki/Config#hidedisabled)
-- [removeExtraJobClass](../wiki/Config#removeextrajobclass)
-- [removeExtraJobContainerClass](../wiki/Config#removeextrajobcontainerclass)
-- [removeServer](../wiki/Config#removeserver)
-- [renameServer](../wiki/Config#renameserver)
-- [setHideDisabled](../wiki/Config#sethidedisabled)
-
-## Constructors
-
-### constructor
-
-• **new Config**()
-
-## Methods
+## Functions
 
 ### addExtraJobClass
 
-▸ `Static` **addExtraJobClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **addExtraJobClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a class to the list of extra job class names.
 
@@ -51,7 +41,7 @@ ___
 
 ### addExtraJobContainerClass
 
-▸ `Static` **addExtraJobContainerClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **addExtraJobContainerClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a class to the list of extra job container class names.
 
@@ -69,7 +59,7 @@ ___
 
 ### addServer
 
-▸ `Static` **addServer**(`url`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **addServer**(`url`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a new jenkins server to Jenkins Jockey's job listing.
 
@@ -87,7 +77,7 @@ ___
 
 ### getExtraJobClasses
 
-▸ `Static` **getExtraJobClasses**(): `string`[]
+▸ **getExtraJobClasses**(): `string`[]
 
 Retrieves the list of extra job class names.
 
@@ -103,7 +93,7 @@ ___
 
 ### getExtraJobContainerClasses
 
-▸ `Static` **getExtraJobContainerClasses**(): `string`[]
+▸ **getExtraJobContainerClasses**(): `string`[]
 
 Retrieves the list of extra job container class names.
 
@@ -119,7 +109,7 @@ ___
 
 ### getServers
 
-▸ `Static` **getServers**(): [`ServerConfig`](../wiki/Exports#serverconfig)[]
+▸ **getServers**(): [`ServerConfig`](../wiki/Exports#serverconfig)[]
 
 Retrieves the list of servers from the configuration.
 
@@ -133,7 +123,7 @@ ___
 
 ### hideDisabled
 
-▸ `Static` **hideDisabled**(): `boolean`
+▸ **hideDisabled**(): `boolean`
 
 Indicates whether or not to hide disabled jobs in the job tree.
 
@@ -147,7 +137,7 @@ ___
 
 ### removeExtraJobClass
 
-▸ `Static` **removeExtraJobClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **removeExtraJobClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Removes a class from the list of extra job class names.
 
@@ -165,7 +155,7 @@ ___
 
 ### removeExtraJobContainerClass
 
-▸ `Static` **removeExtraJobContainerClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **removeExtraJobContainerClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Removes a class from the list of extra job container class names.
 
@@ -183,7 +173,7 @@ ___
 
 ### removeServer
 
-▸ `Static` **removeServer**(`url`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **removeServer**(`url`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Removes a server from the Jenkins Jockey job list.
 
@@ -201,7 +191,7 @@ ___
 
 ### renameServer
 
-▸ `Static` **renameServer**(`url`, `newName`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **renameServer**(`url`, `newName`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Renames a server for display in the job browser.
 
@@ -220,7 +210,7 @@ ___
 
 ### setHideDisabled
 
-▸ `Static` **setHideDisabled**(`hide`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+▸ **setHideDisabled**(`hide`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Sets whether disabled jobs are hidden in the job tree.
 

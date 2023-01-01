@@ -6,5 +6,6 @@
 ### Namespaces
 
 - [commands](../wiki/commands)
+- [config](../wiki/config)
 - [model](../wiki/model)
 - [replay](../wiki/replay)
