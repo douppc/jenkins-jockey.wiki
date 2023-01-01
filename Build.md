@@ -303,7 +303,7 @@ ___
 
 • `get` **url**(): `URL`
 
-{@inheritDoc JobItem.url @override}
+{@inheritDoc JobItem.url}
 
 #### Returns
 

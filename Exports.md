@@ -49,3 +49,7 @@ There are several [commands](../wiki/commands) that can be called as well as som
 - [JobItem](../wiki/JobItem)
 - [Server](../wiki/Server)
 - [Servers](../wiki/Servers)
+
+### Other Classes
+
+- [UnknownItem](../wiki/UnknownItem)

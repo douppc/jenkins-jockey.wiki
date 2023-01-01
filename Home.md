@@ -1,5 +1,3 @@
-# Jenkins Jockey API
-
 The Jenkins Jockey extension provides API that can be used to interact with its features programmatically.
 
 ## Getting Started

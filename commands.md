@@ -185,7 +185,7 @@ This command goes along with the class to job object type mapping described in [
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `item` | `UnknownItem` \| `JobTreeItem` | The unknown job item whose class is to be registered as an extra class for a job. This may be the tree item or the job object itself. |
+| `item` | [`UnknownItem`](../wiki/UnknownItem) \| `JobTreeItem` | The unknown job item whose class is to be registered as an extra class for a job. This may be the tree item or the job object itself. |
 
 #### Returns
 
@@ -207,7 +207,7 @@ This command goes along with the class to job object type mapping described in [
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `item` | `UnknownItem` \| `JobTreeItem` | The unknown job item whose class is to be registered as an extra class for a job container. This may be the tree item or the job object itself. |
+| `item` | [`UnknownItem`](../wiki/UnknownItem) \| `JobTreeItem` | The unknown job item whose class is to be registered as an extra class for a job container. This may be the tree item or the job object itself. |
 
 #### Returns
 

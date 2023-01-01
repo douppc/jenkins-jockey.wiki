@@ -12,6 +12,8 @@ Represents a generic base class for all job items.
 
   ↳ [`Servers`](../wiki/Servers)
 
+  ↳ [`UnknownItem`](../wiki/UnknownItem)
+
 ## Table of contents
 
 ### Properties
