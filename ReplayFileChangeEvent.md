@@ -2,6 +2,10 @@
 
 Event fired when the contents of a [ReplayFile](../wiki/ReplayFile) change.
 
+**`See`**
+
+[onDidChangeContent](../wiki/ReplayFile#ondidchangecontent)
+
 ## Table of contents
 
 ### Accessors
