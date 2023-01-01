@@ -248,13 +248,13 @@ ___
 
 ### url
 
-• `get` **url**(): `URL`
+• `get` **url**(): [`URL`]( https://nodejs.org/api/url.html )
 
 The URL for the job item.
 
 #### Returns
 
-`URL`
+[`URL`]( https://nodejs.org/api/url.html )
 
 #### Overrides
 

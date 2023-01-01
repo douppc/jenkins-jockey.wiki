@@ -60,10 +60,13 @@ There are several [commands](../wiki/commands) that can be called as well as som
 ### Other Classes
 
 - [Config](../wiki/Config)
+- [UnknownItem](../wiki/UnknownItem)
+
+### Replay Classes
+
 - [ReplayFile](../wiki/ReplayFile)
 - [ReplayFileChangeEvent](../wiki/ReplayFileChangeEvent)
 - [ReplayFilesEvent](../wiki/ReplayFilesEvent)
-- [UnknownItem](../wiki/UnknownItem)
 
 ### Type Aliases
 
