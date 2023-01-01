@@ -92,7 +92,7 @@ ___
 
 ### onDidChangeActive
 
-▸ **onDidChangeActive**(`listener`, `thisArgs?`, `disposables?`): `Disposable`
+▸ **onDidChangeActive**(`listener`, `thisArgs?`, `disposables?`): [`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )
 
 Event fired when the active replay build changes.
 
@@ -102,17 +102,17 @@ Event fired when the active replay build changes.
 | :------ | :------ |
 | `listener` | (`e`: `undefined` \| [`Build`](../wiki/Build)) => `any` |
 | `thisArgs?` | `any` |
-| `disposables?` | `Disposable`[] |
+| `disposables?` | [`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )[] |
 
 #### Returns
 
-`Disposable`
+[`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )
 
 ___
 
 ### onDidChangeFiles
 
-▸ **onDidChangeFiles**(`listener`, `thisArgs?`, `disposables?`): `Disposable`
+▸ **onDidChangeFiles**(`listener`, `thisArgs?`, `disposables?`): [`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )
 
 Event fired when the list of replay files changes.
 
@@ -122,11 +122,11 @@ Event fired when the list of replay files changes.
 | :------ | :------ |
 | `listener` | (`e`: [`ReplayFilesEvent`](../wiki/ReplayFilesEvent)) => `any` |
 | `thisArgs?` | `any` |
-| `disposables?` | `Disposable`[] |
+| `disposables?` | [`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )[] |
 
 #### Returns
 
-`Disposable`
+[`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )
 
 ___
 
