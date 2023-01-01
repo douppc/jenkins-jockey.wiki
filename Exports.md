@@ -56,11 +56,11 @@ There are several [commands](../wiki/commands) that can be called as well as som
 - [JobItem](../wiki/JobItem)
 - [Server](../wiki/Server)
 - [Servers](../wiki/Servers)
+- [UnknownItem](../wiki/UnknownItem)
 
 ### Other Classes
 
 - [Config](../wiki/Config)
-- [UnknownItem](../wiki/UnknownItem)
 
 ### Replay Classes
 
