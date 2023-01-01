@@ -33,7 +33,7 @@ Provides access to Jenkins Jockey configuration.
 
 ### addExtraJobClass
 
-▸ `Static` **addExtraJobClass**(`className`): `Promise`<`void`\>
+▸ `Static` **addExtraJobClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a class to the list of extra job class names.
 
@@ -45,13 +45,13 @@ Adds a class to the list of extra job class names.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### addExtraJobContainerClass
 
-▸ `Static` **addExtraJobContainerClass**(`className`): `Promise`<`void`\>
+▸ `Static` **addExtraJobContainerClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a class to the list of extra job container class names.
 
@@ -63,13 +63,13 @@ Adds a class to the list of extra job container class names.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### addServer
 
-▸ `Static` **addServer**(`url`): `Promise`<`void`\>
+▸ `Static` **addServer**(`url`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a new jenkins server to Jenkins Jockey's job listing.
 
@@ -81,7 +81,7 @@ Adds a new jenkins server to Jenkins Jockey's job listing.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 ### removeExtraJobClass
 
-▸ `Static` **removeExtraJobClass**(`className`): `Promise`<`void`\>
+▸ `Static` **removeExtraJobClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Removes a class from the list of extra job class names.
 
@@ -159,13 +159,13 @@ Removes a class from the list of extra job class names.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### removeExtraJobContainerClass
 
-▸ `Static` **removeExtraJobContainerClass**(`className`): `Promise`<`void`\>
+▸ `Static` **removeExtraJobContainerClass**(`className`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Removes a class from the list of extra job container class names.
 
@@ -177,13 +177,13 @@ Removes a class from the list of extra job container class names.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### removeServer
 
-▸ `Static` **removeServer**(`url`): `Promise`<`void`\>
+▸ `Static` **removeServer**(`url`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Removes a server from the Jenkins Jockey job list.
 
@@ -195,13 +195,13 @@ Removes a server from the Jenkins Jockey job list.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### renameServer
 
-▸ `Static` **renameServer**(`url`, `newName`): `Promise`<`void`\>
+▸ `Static` **renameServer**(`url`, `newName`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Renames a server for display in the job browser.
 
@@ -214,13 +214,13 @@ Renames a server for display in the job browser.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### setHideDisabled
 
-▸ `Static` **setHideDisabled**(`hide`): `Promise`<`void`\>
+▸ `Static` **setHideDisabled**(`hide`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Sets whether disabled jobs are hidden in the job tree.
 
@@ -232,4 +232,4 @@ Sets whether disabled jobs are hidden in the job tree.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>

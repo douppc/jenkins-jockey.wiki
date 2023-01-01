@@ -46,7 +46,7 @@ The URI scheme used by the replay system for file content.
 
 ### activate
 
-▸ **activate**(`build`): `Promise`<`void`\>
+▸ **activate**(`build`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Activates a build for replay.
 This will supersede any existing active build and replace it with the given build. Any existing files
@@ -60,7 +60,7 @@ will be abandoned and the new active build's files will be loaded.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
@@ -132,22 +132,22 @@ ___
 
 ### refreshFiles
 
-▸ **refreshFiles**(): `Promise`<`void`\>
+▸ **refreshFiles**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Refreshes the files for the currently active replay build.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### run
 
-▸ **run**(): `Promise`<`void`\>
+▸ **run**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Starts replay for the currently active job.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>

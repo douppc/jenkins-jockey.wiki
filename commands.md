@@ -48,7 +48,7 @@ let success = await commands.excuteCommand('jenkins-jockey.connectServer', url);
 
 ### activateReplay
 
-▸ **activateReplay**(`item`): `Promise`<`void`\>
+▸ **activateReplay**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Activates replay for a given job or build.
 
@@ -60,13 +60,13 @@ Activates replay for a given job or build.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### connectServer
 
-▸ **connectServer**(`urlIn`): `Promise`<`void`\>
+▸ **connectServer**(`urlIn`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Adds a new connection to a Jenkins server.
 
@@ -83,13 +83,13 @@ configuration for Jenkins Jockey.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### disconnectServer
 
-▸ **disconnectServer**(`server`): `Promise`<`void`\>
+▸ **disconnectServer**(`server`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Disconnects from a Jenkins server.
 
@@ -101,25 +101,25 @@ Disconnects from a Jenkins server.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### hideDisabled
 
-▸ **hideDisabled**(): `Promise`<`void`\>
+▸ **hideDisabled**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Sets the hideDisabled configuration option to true.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### openJobInBrowser
 
-▸ **openJobInBrowser**(`item`): `Promise`<`void`\>
+▸ **openJobInBrowser**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to open a job in a browser.
 
@@ -131,13 +131,13 @@ Command to open a job in a browser.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### openReplayWorkspaceFile
 
-▸ **openReplayWorkspaceFile**(`item`): `Promise`<`void`\>
+▸ **openReplayWorkspaceFile**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Opens the file in the workspace that has the same filename as a replay file.
 
@@ -149,13 +149,13 @@ Opens the file in the workspace that has the same filename as a replay file.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### refreshJob
 
-▸ **refreshJob**(`item`): `Promise`<`void`\>
+▸ **refreshJob**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to refresh a job item in the tree.
 
@@ -167,13 +167,13 @@ Command to refresh a job item in the tree.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### registerAsJob
 
-▸ **registerAsJob**(`item`): `Promise`<`void`\>
+▸ **registerAsJob**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to register an unknown job item's class as a job.
 
@@ -189,13 +189,13 @@ This command goes along with the class to job object type mapping described in [
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### registerAsJobContainer
 
-▸ **registerAsJobContainer**(`item`): `Promise`<`void`\>
+▸ **registerAsJobContainer**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to register an unknown job item's class as a job container.
 
@@ -211,13 +211,13 @@ This command goes along with the class to job object type mapping described in [
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### renameServer
 
-▸ **renameServer**(`server`, `name`): `Promise`<`void`\>
+▸ **renameServer**(`server`, `name`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to rename a Jenkins server.
 
@@ -230,25 +230,25 @@ Command to rename a Jenkins server.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### runReplay
 
-▸ **runReplay**(): `Promise`<`void`\>
+▸ **runReplay**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Starts a replay for the active replay build.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### setServerCredentials
 
-▸ **setServerCredentials**(`server`): `Promise`<`void`\>
+▸ **setServerCredentials**(`server`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Updates credentials for a Jenkins server.
 
@@ -260,13 +260,13 @@ Updates credentials for a Jenkins server.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### showBuildLog
 
-▸ **showBuildLog**(`item`): `Promise`<`void`\>
+▸ **showBuildLog**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to show a build log.
 
@@ -278,25 +278,25 @@ Command to show a build log.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### showDisabled
 
-▸ **showDisabled**(): `Promise`<`void`\>
+▸ **showDisabled**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Sets the hideDisabled configuration to false.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### showJson
 
-▸ **showJson**(`item`): `Promise`<`void`\>
+▸ **showJson**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Command to show the JSON for the given build object.
 
@@ -308,13 +308,13 @@ Command to show the JSON for the given build object.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### showReplayDiff
 
-▸ **showReplayDiff**(`item`): `Promise`<`void`\>
+▸ **showReplayDiff**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Shows a diff between a replay file's current content and its original content.
 
@@ -326,13 +326,13 @@ Shows a diff between a replay file's current content and its original content.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
 ### showReplayWorkspaceDiff
 
-▸ **showReplayWorkspaceDiff**(`item`): `Promise`<`void`\>
+▸ **showReplayWorkspaceDiff**(`item`): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Shows a diff between a replay file's current content and the corresponding workspace file, if any.
 
@@ -344,4 +344,4 @@ Shows a diff between a replay file's current content and the corresponding works
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>

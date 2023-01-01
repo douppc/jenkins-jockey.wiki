@@ -214,14 +214,14 @@ The URL for the job item.
 
 ### expand
 
-▸ **expand**(): `Promise`<`void`\>
+▸ **expand**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Expands the children and data of the node.
 This should be overridden by deriving classes to actually expand the data.
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 ___
 
@@ -245,11 +245,11 @@ ___
 
 ### refreshData
 
-▸ **refreshData**(): `Promise`<`void`\>
+▸ **refreshData**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
 
 Refreshes the data for the item as well as its list children (but not the children themselves).
 This method does nothing if the object is not currently [expanded](../wiki/JobItem#expanded).
 
 #### Returns
 
-`Promise`<`void`\>
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
