@@ -13,10 +13,13 @@
 - [activate](../wiki/replay#activate)
 - [getActive](../wiki/replay#getactive)
 - [getFiles](../wiki/replay#getfiles)
-- [onDidChangeActive](../wiki/replay#ondidchangeactive)
-- [onDidChangeFiles](../wiki/replay#ondidchangefiles)
 - [refreshFiles](../wiki/replay#refreshfiles)
 - [run](../wiki/replay#run)
+
+### Events
+
+- [onDidChangeActive](../wiki/replay#ondidchangeactive)
+- [onDidChangeFiles](../wiki/replay#ondidchangefiles)
 
 ## Variables
 
@@ -90,6 +93,30 @@ Retrieves the files retrieved for the active replay job.
 
 ___
 
+### refreshFiles
+
+▸ **refreshFiles**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+
+Refreshes the files for the currently active replay build.
+
+#### Returns
+
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+
+___
+
+### run
+
+▸ **run**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+
+Starts replay for the currently active job.
+
+#### Returns
+
+[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
+
+## Events
+
 ### onDidChangeActive
 
 ▸ **onDidChangeActive**(`listener`, `thisArgs?`, `disposables?`): [`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )
@@ -127,27 +154,3 @@ Event fired when the list of replay files changes.
 #### Returns
 
 [`Disposable`]( https://code.visualstudio.com/api/references/vscode-api#Disposable )
-
-___
-
-### refreshFiles
-
-▸ **refreshFiles**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
-
-Refreshes the files for the currently active replay build.
-
-#### Returns
-
-[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
-
-___
-
-### run
-
-▸ **run**(): [`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
-
-Starts replay for the currently active job.
-
-#### Returns
-
-[`Promise`]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise )<`void`\>
