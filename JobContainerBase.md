@@ -16,11 +16,6 @@ Base class for job items that contain other job items (servers, jobs, and job co
 
 ## Table of contents
 
-### Properties
-
-- [label](../wiki/JobContainerBase#label)
-- [url](../wiki/JobContainerBase#url)
-
 ### Events
 
 - [onDidChangeData](../wiki/JobContainerBase#ondidchangedata)
@@ -32,11 +27,13 @@ Base class for job items that contain other job items (servers, jobs, and job co
 - [enabled](../wiki/JobContainerBase#enabled)
 - [expanded](../wiki/JobContainerBase#expanded)
 - [id](../wiki/JobContainerBase#id)
+- [label](../wiki/JobContainerBase#label)
 - [lastError](../wiki/JobContainerBase#lasterror)
 - [loadState](../wiki/JobContainerBase#loadstate)
 - [objectType](../wiki/JobContainerBase#objecttype)
 - [parent](../wiki/JobContainerBase#parent)
 - [root](../wiki/JobContainerBase#root)
+- [url](../wiki/JobContainerBase#url)
 
 ### Methods
 
@@ -44,36 +41,11 @@ Base class for job items that contain other job items (servers, jobs, and job co
 - [getAllChildren](../wiki/JobContainerBase#getallchildren)
 - [refreshData](../wiki/JobContainerBase#refreshdata)
 
-## Properties
-
-### label
-
-• `Readonly` `Abstract` **label**: `string`
-
-The label that can be used to display the item in a UI.
-The default implementation returns the label that was set on construction. If this label changes
-
-#### Inherited from
-
-[JobItem](../wiki/JobItem).[label](../wiki/JobItem#label)
-
-___
-
-### url
-
-• `Readonly` `Abstract` **url**: `URL`
-
-The URL for the job item.
-
-#### Inherited from
-
-[JobItem](../wiki/JobItem).[url](../wiki/JobItem#url)
-
 ## Events
 
 ### onDidChangeData
 
-• `Readonly` **onDidChangeData**: `Event`<`JobItemChange`\>
+• `Readonly` **onDidChangeData**: `Event`<[`JobItemChange`](../wiki/JobItemChange)\>
 
 Event fired when the data for the job item changes (properties, children, etc).
 
@@ -182,6 +154,23 @@ JobItem.id
 
 ___
 
+### label
+
+• `Abstract` `get` **label**(): `string`
+
+The label that can be used to display the item in a UI.
+The default implementation returns the label that was set on construction. If this label changes
+
+#### Returns
+
+`string`
+
+#### Inherited from
+
+JobItem.label
+
+___
+
 ### lastError
 
 • `get` **lastError**(): `string`
@@ -260,6 +249,22 @@ The root job item (with no parent) of this item.
 #### Inherited from
 
 JobItem.root
+
+___
+
+### url
+
+• `Abstract` `get` **url**(): `URL`
+
+The URL for the job item.
+
+#### Returns
+
+`URL`
+
+#### Inherited from
+
+JobItem.url
 
 ## Methods
 

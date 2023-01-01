@@ -16,11 +16,6 @@ Represents a generic base class for all job items.
 
 ## Table of contents
 
-### Properties
-
-- [label](../wiki/JobItem#label)
-- [url](../wiki/JobItem#url)
-
 ### Events
 
 - [onDidChangeData](../wiki/JobItem#ondidchangedata)
@@ -32,11 +27,13 @@ Represents a generic base class for all job items.
 - [enabled](../wiki/JobItem#enabled)
 - [expanded](../wiki/JobItem#expanded)
 - [id](../wiki/JobItem#id)
+- [label](../wiki/JobItem#label)
 - [lastError](../wiki/JobItem#lasterror)
 - [loadState](../wiki/JobItem#loadstate)
 - [objectType](../wiki/JobItem#objecttype)
 - [parent](../wiki/JobItem#parent)
 - [root](../wiki/JobItem#root)
+- [url](../wiki/JobItem#url)
 
 ### Methods
 
@@ -44,28 +41,11 @@ Represents a generic base class for all job items.
 - [getAllChildren](../wiki/JobItem#getallchildren)
 - [refreshData](../wiki/JobItem#refreshdata)
 
-## Properties
-
-### label
-
-• `Readonly` `Abstract` **label**: `string`
-
-The label that can be used to display the item in a UI.
-The default implementation returns the label that was set on construction. If this label changes
-
-___
-
-### url
-
-• `Readonly` `Abstract` **url**: `URL`
-
-The URL for the job item.
-
 ## Events
 
 ### onDidChangeData
 
-• `Readonly` **onDidChangeData**: `Event`<`JobItemChange`\>
+• `Readonly` **onDidChangeData**: `Event`<[`JobItemChange`](../wiki/JobItemChange)\>
 
 Event fired when the data for the job item changes (properties, children, etc).
 
@@ -146,6 +126,19 @@ This can be useful for tracking connections to this specific instance of job ite
 
 ___
 
+### label
+
+• `Abstract` `get` **label**(): `string`
+
+The label that can be used to display the item in a UI.
+The default implementation returns the label that was set on construction. If this label changes
+
+#### Returns
+
+`string`
+
+___
+
 ### lastError
 
 • `get` **lastError**(): `string`
@@ -204,6 +197,18 @@ The root job item (with no parent) of this item.
 #### Returns
 
 [`JobItem`](../wiki/JobItem)
+
+___
+
+### url
+
+• `Abstract` `get` **url**(): `URL`
+
+The URL for the job item.
+
+#### Returns
+
+`URL`
 
 ## Methods
 

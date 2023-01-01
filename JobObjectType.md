@@ -19,12 +19,12 @@ which class to create, it uses the `_class` property from that listing to determ
 container or a job. While we have knowledge of a few plugins that provide job containers and jobs, it is
 impossible to guarantee which for plugins we've never seen. To combat this, we provide a facility to
 configure additional classes that can be considered [Job](../wiki/Job) and [JobContainer](../wiki/JobContainer) via the
-Config.extraJobClasses and Config.extraJobContainerClasses functions, respectively.
+[getExtraJobClasses](../wiki/Config#getextrajobclasses) and [getExtraJobContainerClasses](../wiki/Config#getextrajobcontainerclasses) functions, respectively.
 
 If a class is encountered that Jenkins Jockey does not recognize, the label will have an " (unknown)"
 suffix and there will be two commands in the contextual menu that allow the user to say whether that object
 is a job or job container. This is ultimately shorthand for adding those classes to the configuration by
-hand or by calling the Config.addExtraJobClass or Config.addExtraJobContainerClass
+hand or by calling the [addExtraJobClass](../wiki/Config#addextrajobclass) or [addExtraJobContainerClass](../wiki/Config#addextrajobcontainerclass)
 functions to add them automatically.
 
 ## Table of contents

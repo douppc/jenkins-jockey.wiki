@@ -23,11 +23,13 @@ There are several [commands](../wiki/commands) that can be called as well as som
 
 - [commands](../wiki/commands)
 - [model](../wiki/model)
+- [replay](../wiki/replay)
 
 ### Enumerations
 
 - [JobItemLoadState](../wiki/JobItemLoadState)
 - [JobObjectType](../wiki/JobObjectType)
+- [ReplayFileChangeType](../wiki/ReplayFileChangeType)
 
 ### API Response Classes
 
@@ -39,6 +41,10 @@ There are several [commands](../wiki/commands) that can be called as well as som
 - [JobListingData](../wiki/JobListingData)
 - [ReplayFileData](../wiki/ReplayFileData)
 - [ServerData](../wiki/ServerData)
+
+### Event Classes
+
+- [JobItemChange](../wiki/JobItemChange)
 
 ### Model Classes
 
@@ -52,4 +58,28 @@ There are several [commands](../wiki/commands) that can be called as well as som
 
 ### Other Classes
 
+- [Config](../wiki/Config)
+- [HealthReportData](../wiki/HealthReportData)
+- [ReplayFile](../wiki/ReplayFile)
+- [ReplayFileChangeEvent](../wiki/ReplayFileChangeEvent)
+- [ReplayFilesEvent](../wiki/ReplayFilesEvent)
 - [UnknownItem](../wiki/UnknownItem)
+
+### Type Aliases
+
+- [ServerConfig](../wiki/Exports#serverconfig)
+
+## Type Aliases
+
+### ServerConfig
+
+Ƭ **ServerConfig**: `Object`
+
+A server entry in the configuration.
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `label` | `string` | The label shown for the server in the UI. |
+| `url` | `string` | The URL for the server. This should be URL.host when calling this API to get consistent matches. |

@@ -39,7 +39,7 @@ Represents a container of jobs.
 
 ### onDidChangeData
 
-• `Readonly` **onDidChangeData**: `Event`<`JobItemChange`\>
+• `Readonly` **onDidChangeData**: `Event`<[`JobItemChange`](../wiki/JobItemChange)\>
 
 Event fired when the data for the job item changes (properties, children, etc).
 
@@ -152,7 +152,8 @@ ___
 
 • `get` **label**(): `string`
 
-{@inheritDoc JobItem.label}
+The label that can be used to display the item in a UI.
+The default implementation returns the label that was set on construction. If this label changes
 
 #### Returns
 
@@ -249,7 +250,7 @@ ___
 
 • `get` **url**(): `URL`
 
-{@inheritDoc JobItem.url}
+The URL for the job item.
 
 #### Returns
 

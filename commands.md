@@ -145,7 +145,7 @@ Opens the file in the workspace that has the same filename as a replay file.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `item` | `ReplayFile` \| `ReplayTreeItem` | The tree item or replay file for which to show the workspace file. |
+| `item` | [`ReplayFile`](../wiki/ReplayFile) \| `ReplayTreeItem` | The tree item or replay file for which to show the workspace file. |
 
 #### Returns
 
@@ -322,7 +322,7 @@ Shows a diff between a replay file's current content and its original content.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `item` | `ReplayFile` \| `ReplayTreeItem` | The tree item or replay file for which to show the diff. |
+| `item` | [`ReplayFile`](../wiki/ReplayFile) \| `ReplayTreeItem` | The tree item or replay file for which to show the diff. |
 
 #### Returns
 
@@ -340,7 +340,7 @@ Shows a diff between a replay file's current content and the corresponding works
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `item` | `ReplayFile` \| `ReplayTreeItem` | The tree item or replay file for which to show the diff. |
+| `item` | [`ReplayFile`](../wiki/ReplayFile) \| `ReplayTreeItem` | The tree item or replay file for which to show the diff. |
 
 #### Returns
 

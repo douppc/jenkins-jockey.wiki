@@ -125,13 +125,13 @@ ___
 
 ### healthReport
 
-• `get` **healthReport**(): `HealthReportData`[]
+• `get` **healthReport**(): [`HealthReportData`](../wiki/HealthReportData)[]
 
 The health report objects.
 
 #### Returns
 
-`HealthReportData`[]
+[`HealthReportData`](../wiki/HealthReportData)[]
 
 ___
 

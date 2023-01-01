@@ -7,3 +7,4 @@
 
 - [commands](../wiki/commands)
 - [model](../wiki/model)
+- [replay](../wiki/replay)
