@@ -43,10 +43,6 @@ There are several [commands](../wiki/commands) that can be called as well as som
 - [ReplayFileData](../wiki/ReplayFileData)
 - [ServerData](../wiki/ServerData)
 
-### Event Classes
-
-- [JobItemChangeEvent](../wiki/JobItemChangeEvent)
-
 ### Model Classes
 
 - [Build](../wiki/Build)
@@ -65,6 +61,7 @@ There are several [commands](../wiki/commands) that can be called as well as som
 
 ### Events
 
+- [JobItemChangeEvent](../wiki/JobItemChangeEvent)
 - [ReplayFileChangeEvent](../wiki/ReplayFileChangeEvent)
 - [ReplayFilesEvent](../wiki/ReplayFilesEvent)
 
