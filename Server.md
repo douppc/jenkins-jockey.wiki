@@ -39,7 +39,7 @@ Class represents a Jenkins server.
 
 ### onDidChangeData
 
-• `Readonly` **onDidChangeData**: `Event`<[`JobItemChange`](../wiki/JobItemChange)\>
+• `Readonly` **onDidChangeData**: `Event`<[`JobItemChangeEvent`](../wiki/JobItemChangeEvent)\>
 
 Event fired when the data for the job item changes (properties, children, etc).
 

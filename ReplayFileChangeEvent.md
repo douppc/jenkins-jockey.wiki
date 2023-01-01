@@ -1,34 +1,21 @@
 # Class: ReplayFileChangeEvent
 
+Event fired when the contents of a [ReplayFile](../wiki/ReplayFile) change.
+
 ## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/ReplayFileChangeEvent#constructor)
 
 ### Accessors
 
 - [changeType](../wiki/ReplayFileChangeEvent#changetype)
 - [file](../wiki/ReplayFileChangeEvent#file)
 
-## Constructors
-
-### constructor
-
-• **new ReplayFileChangeEvent**(`file`, `change`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `file` | [`ReplayFile`](../wiki/ReplayFile) |
-| `change` | [`ReplayFileChangeType`](../wiki/ReplayFileChangeType) |
-
 ## Accessors
 
 ### changeType
 
 • `get` **changeType**(): [`ReplayFileChangeType`](../wiki/ReplayFileChangeType)
+
+Indicates what content changed in the file.
 
 #### Returns
 
@@ -39,6 +26,8 @@ ___
 ### file
 
 • `get` **file**(): [`ReplayFile`](../wiki/ReplayFile)
+
+The file that was changed.
 
 #### Returns
 

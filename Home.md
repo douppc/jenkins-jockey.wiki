@@ -17,8 +17,8 @@ This is equivalent to:
 import * as jenkinsJockey from 'jenkins-jockey';
 ```
 
-Jenkins Jockey provides some [namespaces](modules.md#namespaces) as entry points in very much the same way
-Visual Studio Code's API does:
+Jenkins Jockey provides some namespaces ([commands](commands.md), [model](model.md), and [replay](replay.md))
+as entry points in very much the same way Visual Studio Code's API does:
 
 ```ts
 const jenkinsJockey = extensions.getExtension('doupp.jenkins-jockey').exports;
@@ -27,4 +27,4 @@ jenkinsJockey.model.servers // <-- the servers that have been added, for example
 
 ## Further Reading
 
-See the [API Docs](modules.md) for details.
+See the [Exports](Exports.md) for listing of exported API.

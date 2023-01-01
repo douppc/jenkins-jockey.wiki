@@ -1,4 +1,4 @@
-# Class: JobItemChange
+# Class: JobItemChangeEvent
 
 Represents a change to a JobItem.
 This is emitted any time children or any properties of a JobItem have changed.
@@ -7,12 +7,12 @@ This is emitted any time children or any properties of a JobItem have changed.
 
 ### Accessors
 
-- [changedProperties](../wiki/JobItemChange#changedproperties)
-- [item](../wiki/JobItemChange#item)
+- [changedProperties](../wiki/JobItemChangeEvent#changedproperties)
+- [item](../wiki/JobItemChangeEvent#item)
 
 ### Methods
 
-- [propertyChanged](../wiki/JobItemChange#propertychanged)
+- [propertyChanged](../wiki/JobItemChangeEvent#propertychanged)
 
 ## Accessors
 

@@ -35,6 +35,7 @@ There are several [commands](../wiki/commands) that can be called as well as som
 
 - [BuildData](../wiki/BuildData)
 - [BuildListingData](../wiki/BuildListingData)
+- [HealthReportData](../wiki/HealthReportData)
 - [IncrementalLogData](../wiki/IncrementalLogData)
 - [JobContainerData](../wiki/JobContainerData)
 - [JobData](../wiki/JobData)
@@ -44,7 +45,7 @@ There are several [commands](../wiki/commands) that can be called as well as som
 
 ### Event Classes
 
-- [JobItemChange](../wiki/JobItemChange)
+- [JobItemChangeEvent](../wiki/JobItemChangeEvent)
 
 ### Model Classes
 
@@ -59,7 +60,6 @@ There are several [commands](../wiki/commands) that can be called as well as som
 ### Other Classes
 
 - [Config](../wiki/Config)
-- [HealthReportData](../wiki/HealthReportData)
 - [ReplayFile](../wiki/ReplayFile)
 - [ReplayFileChangeEvent](../wiki/ReplayFileChangeEvent)
 - [ReplayFilesEvent](../wiki/ReplayFilesEvent)

@@ -1,65 +1,53 @@
 # Class: ReplayFile
 
-## Implements
+A file included in a job replay.
 
-- `FileStat`
+**`Remarks`**
+
+These files can be retrieved from [getFiles](../wiki/replay#getfiles) and represent each of the files that can be
+modified when running the replay for the active build.
+
+Each `ReplayFile` is effectively two files:
+- current content: a file is provided at the URI provided by the [uri](../wiki/ReplayFile#uri) property that
+  represents the current content of the file that will be submitted when the next replay is triggered.
+- original content: a file is preovided at the URI provided by the [origUri](../wiki/ReplayFile#origuri) property that
+  represents the original content of the file from the previous build.
 
 ## Table of contents
 
-### Properties
+### Events
 
-- [\_content](../wiki/ReplayFile#_content)
-- [\_data](../wiki/ReplayFile#_data)
-- [\_onDidChangeContent](../wiki/ReplayFile#_ondidchangecontent)
 - [onDidChangeContent](../wiki/ReplayFile#ondidchangecontent)
 
 ### Accessors
 
 - [content](../wiki/ReplayFile#content)
-- [ctime](../wiki/ReplayFile#ctime)
 - [data](../wiki/ReplayFile#data)
 - [fileName](../wiki/ReplayFile#filename)
 - [label](../wiki/ReplayFile#label)
-- [mtime](../wiki/ReplayFile#mtime)
 - [origUri](../wiki/ReplayFile#origuri)
 - [originalContent](../wiki/ReplayFile#originalcontent)
-- [size](../wiki/ReplayFile#size)
-- [type](../wiki/ReplayFile#type)
 - [uri](../wiki/ReplayFile#uri)
 
 ### Methods
 
 - [revert](../wiki/ReplayFile#revert)
 
-## Properties
-
-### \_content
-
-• `Protected` **\_content**: `string`
-
-___
-
-### \_data
-
-• `Protected` **\_data**: [`ReplayFileData`](../wiki/ReplayFileData)
-
-___
-
-### \_onDidChangeContent
-
-• `Protected` **\_onDidChangeContent**: `EventEmitter`<[`ReplayFileChangeEvent`](../wiki/ReplayFileChangeEvent)\>
-
-___
+## Events
 
 ### onDidChangeContent
 
 • **onDidChangeContent**: `Event`<[`ReplayFileChangeEvent`](../wiki/ReplayFileChangeEvent)\>
+
+Event fired when the content or original content of this file changes.
 
 ## Accessors
 
 ### content
 
 • `get` **content**(): `string`
+
+The current content of the file.
 
 #### Returns
 
@@ -79,23 +67,11 @@ ___
 
 ___
 
-### ctime
-
-• `get` **ctime**(): `number`
-
-#### Returns
-
-`number`
-
-#### Implementation of
-
-FileStat.ctime
-
-___
-
 ### data
 
 • `get` **data**(): [`ReplayFileData`](../wiki/ReplayFileData)
+
+The representation of the file retrieved from the API.
 
 #### Returns
 
@@ -107,6 +83,8 @@ ___
 
 • `get` **fileName**(): `string`
 
+The name of the file with the appropriate extension (<whatever>.groovy).
+
 #### Returns
 
 `string`
@@ -117,29 +95,19 @@ ___
 
 • `get` **label**(): `string`
 
+The label used to display the file in the tree, if relevant.
+
 #### Returns
 
 `string`
 
 ___
 
-### mtime
-
-• `get` **mtime**(): `number`
-
-#### Returns
-
-`number`
-
-#### Implementation of
-
-FileStat.mtime
-
-___
-
 ### origUri
 
 • `get` **origUri**(): `Uri`
+
+The URI that can be used to access the contents of the file from the previous build.
 
 #### Returns
 
@@ -151,43 +119,19 @@ ___
 
 • `get` **originalContent**(): `string`
 
+The content of the file from the previous build.
+
 #### Returns
 
 `string`
 
 ___
 
-### size
-
-• `get` **size**(): `number`
-
-#### Returns
-
-`number`
-
-#### Implementation of
-
-FileStat.size
-
-___
-
-### type
-
-• `get` **type**(): `FileType`
-
-#### Returns
-
-`FileType`
-
-#### Implementation of
-
-FileStat.type
-
-___
-
 ### uri
 
 • `get` **uri**(): `Uri`
+
+The URI that can be used access the curent contents of the file.
 
 #### Returns
 
@@ -198,6 +142,8 @@ ___
 ### revert
 
 ▸ **revert**(): `void`
+
+Reverts the current content of the file back to the original content from the previous build.
 
 #### Returns
 
