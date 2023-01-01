@@ -12,6 +12,7 @@ Each `ReplayFile` is effectively two files:
   represents the current content of the file that will be submitted when the next replay is triggered.
 - original content: a file is preovided at the URI provided by the [origUri](../wiki/ReplayFile#origuri) property that
   represents the original content of the file from the previous build.
+
 These URIs can then be used to view the respective content, view diffs, etc.
 
 ## Table of contents
