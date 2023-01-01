@@ -61,12 +61,9 @@ There are several [commands](../wiki/commands) that can be called as well as som
 ### Other Classes
 
 - [Config](../wiki/Config)
-
-### Replay Classes
-
 - [ReplayFile](../wiki/ReplayFile)
 
-### Replay Events
+### Events
 
 - [ReplayFileChangeEvent](../wiki/ReplayFileChangeEvent)
 - [ReplayFilesEvent](../wiki/ReplayFilesEvent)
